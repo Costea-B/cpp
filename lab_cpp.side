@@ -1,0 +1,83 @@
+{
+  "id": "afdbc30a-8ebb-4e3d-9231-a44d9f65870c",
+  "version": "2.0",
+  "name": "lab_cpp",
+  "url": "https://www.amazon.com",
+  "tests": [{
+    "id": "1156ad36-e930-45eb-925c-ad5856186460",
+    "name": "Untitled",
+    "commands": [{
+      "id": "cfb39914-c512-4379-871d-45dc59bfdddf",
+      "comment": "",
+      "command": "open",
+      "target": "/ref=nav_logo",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2ba464ad-7b8e-461e-a624-d4d9e5d6acf8",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1936x1048",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e432ce05-282d-4877-a187-32abf5ab99c8",
+      "comment": "",
+      "command": "click",
+      "target": "id=nav-logo-sprites",
+      "targets": [
+        ["id=nav-logo-sprites", "id"],
+        ["css=#nav-logo-sprites", "css:finder"],
+        ["xpath=//a[@id='nav-logo-sprites']", "xpath:attributes"],
+        ["xpath=//div[@id='nav-logo']/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/ref=nav_logo')]", "xpath:href"],
+        ["xpath=//div/div/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "33bb1722-8a74-4b96-a1e1-b80968fc5aa3",
+      "comment": "",
+      "command": "click",
+      "target": "css=.icp-nav-flag",
+      "targets": [
+        ["css=.icp-nav-flag", "css:finder"],
+        ["xpath=//div[@id='icp-nav-flyout']/a/span/span[2]/span", "xpath:idRelative"],
+        ["xpath=//span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b99e1f7f-7498-440c-a5a9-3ec9abbd2771",
+      "comment": "",
+      "command": "click",
+      "target": "css=.a-row:nth-child(6) .a-label > span > span:nth-child(1)",
+      "targets": [
+        ["css=.a-row:nth-child(6) .a-label > span > span:nth-child(1)", "css:finder"],
+        ["xpath=//div[@id='icp-language-settings']/div[3]/div/label/span/span/span", "xpath:idRelative"],
+        ["xpath=//div[3]/div/label/span/span/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "80a5cf11-c5cc-4ac4-bea2-b8f9821a5989",
+      "comment": "",
+      "command": "click",
+      "target": "css=#icp-save-button .a-button-input",
+      "targets": [
+        ["css=#icp-save-button .a-button-input", "css:finder"],
+        ["xpath=(//input[@type='submit'])[4]", "xpath:attributes"],
+        ["xpath=//span[@id='icp-save-button']/span/input", "xpath:idRelative"],
+        ["xpath=//body/div/div/div/span[2]/span/input", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "b5df2ff3-cc6a-475b-8490-3aafd601a64c",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["1156ad36-e930-45eb-925c-ad5856186460"]
+  }],
+  "urls": ["https://www.amazon.com/"],
+  "plugins": []
+}
